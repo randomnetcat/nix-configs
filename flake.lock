@@ -403,11 +403,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795827905,
-        "narHash": "sha256-Udjs2j0EkvK+qGXKHRIQwXWRgzNBIl4oXSUktuOzbmQ=",
+        "lastModified": 1796066311,
+        "narHash": "sha256-eJpMNE/0ncEv/deNrr8wxhF4E/LZqHeDFDOkumUoR8c=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "5f5abf5eb8de62d954232f3797b5bf4505656b91",
+        "rev": "84b10ba48b25ae0e8a87867684e5f025f550db58",
         "type": "github"
       },
       "original": {
@@ -569,11 +569,11 @@
     },
     "nixpkgsSmall": {
       "locked": {
-        "lastModified": 1795991173,
-        "narHash": "sha256-fDVKwl16gt/oK3YEHk5bTty79n9Hjz+ysV/89W5Rt54=",
+        "lastModified": 1796120664,
+        "narHash": "sha256-xeAxfCOUhBh+uFVebL65F4qoGCJi4Z6d45upDH2t+dk=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "196da2b05cc76258c89fde68c8f4bc07cc5a894f",
+        "rev": "b5d3ea6c1e32509e55bbdc01820891a07adc47a6",
         "type": "github"
       },
       "original": {
@@ -621,11 +621,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1796023795,
-        "narHash": "sha256-swumuBD7ZMWLKNZaT663WVmaHdYcTUGzpJRmWWLjCzs=",
+        "lastModified": 1796138984,
+        "narHash": "sha256-vjjohePOU3fwGusdps7VLn45LkxDywxC7BgDgieMp00=",
         "owner": "nix-community",
         "repo": "nur",
-        "rev": "a4393d334071ba53b0fa1f1f3a7c6ab691c00b7d",
+        "rev": "2d4f571d547bb1487e5de19e5204d1a2319875c2",
         "type": "github"
       },
       "original": {
@@ -752,11 +752,11 @@
         "scoutshonour": "scoutshonour"
       },
       "locked": {
-        "lastModified": 1795655966,
-        "narHash": "sha256-6VlW5X0xwJyL+48n9LXf5Wgyzbpoe3IpGdv+yIKo/sA=",
+        "lastModified": 1796052025,
+        "narHash": "sha256-m+6etqEYJkZAGa0vEAOdhNPwfPrmB7n1GKZmCbw8tpI=",
         "ref": "refs/heads/main",
-        "rev": "91c02c3d993bb7be13a5983433c3c3993364681d",
-        "revCount": 534,
+        "rev": "e8df581304249a6b6be1dd8f3b79f3c95e0ec2d5",
+        "revCount": 535,
         "type": "git",
         "url": "https://git.qenya.tel/qenya/nixfiles.git"
       },
