@@ -25,6 +25,7 @@
       "media-creation"
       "ncsu"
       "nomic"
+      "python-development"
       "sysadmin"
       "web-browsing"
     ] ++ [
