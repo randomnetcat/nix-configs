@@ -12,6 +12,10 @@
     };
 
     nixpkgs = {
+      url = "github:nixos/nixpkgs/nixos-unstable";
+    };
+
+    nixpkgsSmall = {
       url = "github:nixos/nixpkgs/nixos-unstable-small";
     };
 
@@ -40,7 +44,7 @@
 
       inputs = {
         nixpkgs.follows = "nixpkgs";
-        nixpkgs-small.follows = "nixpkgs";
+        nixpkgs-small.follows = "nixpkgsSmall";
       };
     };
 
@@ -60,7 +64,7 @@
     };
   };
 
-  outputs = { self, nixpkgs, home-manager, nur, colmena, flake-utils, lanzaboote, ... }@inputs:
+  outputs = { self, nixpkgs, nixpkgsSmall, home-manager, nur, colmena, flake-utils, lanzaboote, ... }@inputs:
     let
       lib = nixpkgs.lib;
 
@@ -119,19 +123,19 @@
         };
 
         reese = {
-          pkgsFlake = nixpkgs;
+          pkgsFlake = nixpkgsSmall;
           system = "aarch64-linux";
           modules = [ ./hosts/reese ];
         };
 
         bear = {
-          pkgsFlake = nixpkgs;
+          pkgsFlake = nixpkgsSmall;
           system = "aarch64-linux";
           modules = [ ./hosts/bear ];
         };
 
         shaw = {
-          pkgsFlake = nixpkgs;
+          pkgsFlake = nixpkgsSmall;
           system = "x86_64-linux";
           modules = [
             ./hosts/shaw
@@ -140,7 +144,7 @@
         };
 
         leon = {
-          pkgsFlake = nixpkgs;
+          pkgsFlake = nixpkgsSmall;
           system = "x86_64-linux";
           modules = [ ./hosts/leon ];
         };
