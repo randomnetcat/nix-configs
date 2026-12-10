@@ -196,6 +196,8 @@ in
                 ${lib.optionalString config.services.rspamd.enable ''
                   rspamd {
                     api_path http://127.0.0.1:11333
+                    reject_action quarantine
+                    soft_reject_action quarantine
                   }
                 ''}
             }
