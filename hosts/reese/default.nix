@@ -16,8 +16,8 @@
     ./remote-build.nix
     ./prometheus.nix
 
+    ./actual
     ./mastodon/personal.nix
-
     ./nomic-web
   ];
 
