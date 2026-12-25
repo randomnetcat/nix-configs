@@ -138,7 +138,7 @@ in
               deny all;
             }
 
-            resolver 8.8.8.8;
+            resolver 127.0.0.53;
             proxy_set_header Host ${cfg.objectStorage.bucketName}.${cfg.objectStorage.bucketHostname};
             proxy_set_header Connection '';
             proxy_set_header Authorization '';

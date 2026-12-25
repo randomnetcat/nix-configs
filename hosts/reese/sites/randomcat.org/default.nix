@@ -2,10 +2,13 @@
 
 let
   proxyRawGithub' = { path, contentType ? null }: {
-    proxyPass = "https://raw.githubusercontent.com/${path}";
     recommendedProxySettings = false;
 
     extraConfig = ''
+      resolver 127.0.0.53 valid=30s;
+      set $backend raw.githubusercontent.com;
+      proxy_pass https://$backend/${path};
+
       proxy_set_header Host "raw.githubusercontent.com";
 
       ${lib.optionalString (contentType != null) ''

@@ -237,8 +237,16 @@ in
     };
 
     services.nginx.virtualHosts."${wikiHost}" = {
-      locations."${wikiSubpath}/".proxyPass = "http://[${containers.wiki.localIP6}]:${toString wikiPort}/";
-      locations."${wikiSubpath}/rest.php/".proxyPass = "http://[${containers.wiki.localIP6}]:${toString wikiPort}/wiki/rest.php/";
+      locations."${wikiSubpath}/" = {
+        recommendedProxySettings = true;
+        proxyPass = "http://[${containers.wiki.localIP6}]:${toString wikiPort}/";
+      };
+
+      locations."${wikiSubpath}/rest.php/" = {
+        recommendedProxySettings = true;
+        proxyPass = "http://[${containers.wiki.localIP6}]:${toString wikiPort}/wiki/rest.php/";
+      };
+
       locations."=${wikiSubpath}/images/logo".alias = wikiLogo;
     };
   };

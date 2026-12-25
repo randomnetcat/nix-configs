@@ -17,7 +17,6 @@
       recommendedTlsSettings = true;
       recommendedOptimisation = true;
       recommendedGzipSettings = true;
-      recommendedProxySettings = true;
     };
 
     networking.nat.enable = true;
