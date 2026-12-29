@@ -163,6 +163,7 @@ in
             tryFiles = "/$1 =404";
 
             extraConfig = ''
+              proxy_hide_header Content-Type;
               add_header Content-Type application/json;
             '';
           };
