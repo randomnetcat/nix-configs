@@ -15,6 +15,7 @@
     ./agorabot.nix
     ./remote-build.nix
     ./prometheus.nix
+    ./kanboard.nix
 
     ./actual
     ./mastodon/personal.nix

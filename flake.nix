@@ -62,6 +62,11 @@
       url = "github:randomnetcat/asustor-platform-driver";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    kanboard-oauth2 = {
+      url = "github:kanboard/plugin-oauth2";
+      flake = false;
+    };
   };
 
   outputs = { self, nixpkgs, nixpkgsSmall, home-manager, nur, colmena, flake-utils, lanzaboote, ... }@inputs:
