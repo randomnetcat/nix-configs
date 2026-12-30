@@ -16,6 +16,7 @@
     ./remote-build.nix
     ./prometheus.nix
     ./kanboard.nix
+    ./mail-alerting.nix
 
     ./actual
     ./mastodon/personal.nix

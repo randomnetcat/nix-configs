@@ -30,6 +30,8 @@ let
     "DiskFreeLow"
     "ScrapeDownNonPortable"
     "ScrapeDownPortable"
+    "MailInvalidCert"
+    "MailMissingTlsa"
   ];
 
   # This helps to prevent typos in the service configurations later.
@@ -129,6 +131,30 @@ in
                   "hostname"
                 ];
               }
+
+              {
+                matchers = [
+                  "alertname = ${alerts.MailInvalidCert}"
+                ];
+
+                repeat_interval = "6h";
+
+                group_by = [
+                  "mail_hostname"
+                ];
+              }
+
+              {
+                matchers = [
+                  "alertname = ${alerts.MailMissingTlsa}"
+                ];
+
+                repeat_interval = "6h";
+
+                group_by = [
+                  "record"
+                ];
+              }
             ];
           };
         };
@@ -172,6 +198,20 @@ in
               expr: 'node_filesystem_free_bytes{mountpoint=~"/|/nix(/store)?|/boot|/var(/lib)?|/tmp|/var/tmp"} / node_filesystem_size_bytes < 0.1'
               annotations:
                 summary: "Host {{ $labels.hostname }} has less than 10% free disk space on {{ $labels.mountpoint }}"
+          - name: mail
+            rules:
+            - alert: ${alerts.MailInvalidCert}
+              expr: 'mtce_imap_status != 1'
+              annotations:
+                summary: "Mail server {{ $labels.mail_hostname }} down or presents invalid TLS certificate for IMAP."
+            - alert: ${alerts.MailInvalidCert}
+              expr: 'mtce_smtp_status != 1'
+              annotations:
+                summary: "Mail server {{ $labels.mail_hostname }} down or presents invalid TLS certificate for submission."
+            - alert: ${alerts.MailMissingTlsa}
+              expr: 'mtce_tlsa_status != 1'
+              annotations:
+                summary: "TLSA record {{ $labels.record }} missing."
         ''
       ];
 
