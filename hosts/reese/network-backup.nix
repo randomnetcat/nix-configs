@@ -16,8 +16,6 @@ let
       })
       m.datasets)
     hostMovements;
-
-  sshKeySecret = ./secrets/sync-key;
 in
 {
   imports = [
