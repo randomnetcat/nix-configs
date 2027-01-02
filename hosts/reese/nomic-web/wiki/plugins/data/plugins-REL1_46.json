@@ -4,11 +4,11 @@
     "hash": "sha256-20qK/rZXmIOAnwA4HdedEfHteLb6k4DOofdQTBJQU0A="
   },
   "DarkMode": {
-    "url": "https://web.archive.org/web/20261230055142if_/https://extdist.wmflabs.org/dist/extensions/DarkMode-REL1_46-1e95cc1.tar.gz",
-    "hash": "sha256-16l9NKCJjgP/JZ05OZMaJ6u+V+yUR27BkNiME5GSzq8="
+    "url": "https://extdist.wmflabs.org/dist/extensions/DarkMode-REL1_46-7c4f6f8.tar.gz",
+    "hash": "sha256-WqSZ+ppPeqOE+MTtVHbDo8LtLWkEjjGGBR+Ggw1vD+E="
   },
   "MobileFrontend": {
-    "url": "https://web.archive.org/web/https://extdist.wmflabs.org/dist/extensions/MobileFrontend-REL1_46-6c0123f.tar.gz",
+    "url": "https://web.archive.org/web/20270101061713if_/https://extdist.wmflabs.org/dist/extensions/MobileFrontend-REL1_46-6c0123f.tar.gz",
     "hash": "sha256-cE+cIDpCJ2njnOyNAF4sG9SbuK7Bn/BiJIDlzxpOP58="
   }
 }
