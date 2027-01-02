@@ -112,7 +112,13 @@ while read -r plugin_name; do
 		echo "Hash: $prefetch_hash"
 	} >&2
 
-	jq_args+=(--argjson "$plugin_name" "$(jq -n '$ARGS.named' --arg 'url' "$effective_url" --arg 'hash' "$prefetch_hash")")
+	if [[ "$effective_url" != "$plugin_url" ]]; then
+		json_urls="$(jq -n '$ARGS.positional' --args "$effective_url" "$plugin_url")"
+	else
+		json_urls="$(jq -n '$ARGS.positional' --args "$effective_url")"
+	fi
+
+	jq_args+=(--argjson "$plugin_name" "$(jq -n '$ARGS.named' --argjson 'urls' "$json_urls" --arg 'hash' "$prefetch_hash")")
 done < ./plugin-names.txt
 
 mkdir -p data

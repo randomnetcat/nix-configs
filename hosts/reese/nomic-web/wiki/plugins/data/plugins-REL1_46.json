@@ -1,14 +1,21 @@
 {
   "CodeMirror": {
-    "url": "https://extdist.wmflabs.org/dist/extensions/CodeMirror-REL1_46-812c61d.tar.gz",
+    "urls": [
+      "https://extdist.wmflabs.org/dist/extensions/CodeMirror-REL1_46-812c61d.tar.gz"
+    ],
     "hash": "sha256-20qK/rZXmIOAnwA4HdedEfHteLb6k4DOofdQTBJQU0A="
   },
   "DarkMode": {
-    "url": "https://extdist.wmflabs.org/dist/extensions/DarkMode-REL1_46-7c4f6f8.tar.gz",
+    "urls": [
+      "https://extdist.wmflabs.org/dist/extensions/DarkMode-REL1_46-7c4f6f8.tar.gz"
+    ],
     "hash": "sha256-WqSZ+ppPeqOE+MTtVHbDo8LtLWkEjjGGBR+Ggw1vD+E="
   },
   "MobileFrontend": {
-    "url": "https://web.archive.org/web/20270101061713if_/https://extdist.wmflabs.org/dist/extensions/MobileFrontend-REL1_46-6c0123f.tar.gz",
+    "urls": [
+      "https://web.archive.org/web/20270101061713if_/https://extdist.wmflabs.org/dist/extensions/MobileFrontend-REL1_46-6c0123f.tar.gz",
+      "https://extdist.wmflabs.org/dist/extensions/MobileFrontend-REL1_46-6c0123f.tar.gz"
+    ],
     "hash": "sha256-cE+cIDpCJ2njnOyNAF4sG9SbuK7Bn/BiJIDlzxpOP58="
   }
 }

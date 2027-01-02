@@ -77,7 +77,7 @@ in
 
                 versionedPlugins = lib.mapAttrs
                   (n: v: pkgs.fetchzip {
-                    url = v.url;
+                    urls = v.urls or [v.url];
                     hash = v.hash;
                   })
                   (builtins.fromJSON (builtins.readFile (./plugins/data + "/plugins-${mediawikiRelease}.json")));
